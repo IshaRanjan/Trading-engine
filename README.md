@@ -13,7 +13,15 @@ A real-time electronic trading engine built using **Java, QuickFIX/J, MySQL, Apa
 The system simulates the core workflow of an electronic trading platform: receiving FIX orders, maintaining an order book, matching buy and sell orders, generating executions, persisting trading data, publishing market-data events, and displaying everything through a real-time web dashboard.
 
 ---
+## Screenshots
 
+### Trading Dashboard
+
+![Trading Dashboard](./screenshots/dashboard.png)
+
+### Trades
+
+![Trades](./screenshots/trades.png)
 ## Table of Contents
 
 - [Quick Start](#quick-start)
