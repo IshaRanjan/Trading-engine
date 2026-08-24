@@ -33,7 +33,6 @@ The system simulates the core workflow of an electronic trading platform: receiv
 - [Kafka LTP Streaming](#kafka-ltp-streaming)
 - [WebSocket Communication](#websocket-communication)
 - [React Dashboard](#react-dashboard)
-- [Screenshots / Demo](#screenshots--demo)
 - [Python Test Client](#python-test-client)
 - [Stress Testing](#stress-testing)
 - [Ports](#ports)
@@ -48,16 +47,11 @@ The system simulates the core workflow of an electronic trading platform: receiv
 - [Complete Local Workflow](#complete-local-workflow)
 - [Example Order](#example-order)
 - [Example Matching](#example-matching)
-- [Troubleshooting](#troubleshooting)
 - [Design Decisions](#design-decisions)
 - [Testing Strategy](#testing-strategy)
 - [Known Limitations](#known-limitations)
 - [Future Improvements](#future-improvements)
-- [Interview Explanation](#interview-explanation)
-- [Contributing](#contributing)
-- [License](#license)
 - [Acknowledgments](#acknowledgments)
-- [Contact](#contact)
 
 ---
 
